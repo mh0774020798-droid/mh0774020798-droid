@@ -11,7 +11,8 @@
 | פרויקט | מה הוא עושה | קישור |
 |:--|:--|:--|
 | **[צ׳אט כשר](https://github.com/mh0774020798-droid/kosher-chat)** | עוזר AI מקומי שפועל ללא אינטרנט | [⬇️ הורדה](https://github.com/mh0774020798-droid/kosher-chat/releases) |
-| **[ספוט-דוס](https://github.com/mh0774020798-droid/SpotDos-3.8.6)** | נגן מוזיקה אופליין | [⬇️ הורדה](https://github.com/mh0774020798-droid/SpotDos-3.8.6/releases) |
+| **[ספוט-דוס 3.9.0](https://github.com/mh0774020798-droid/apps)** | נגן אופליין לאנדרואיד, לווינדוס ולמק | [⬇️ הורדה](https://github.com/mh0774020798-droid/apps/releases) |
+| **[כל האפליקציות](https://github.com/mh0774020798-droid/apps)** | עוזר אופליין, מסך מפוצל ובמקומן | [⬇️ הורדה](https://github.com/mh0774020798-droid/apps/releases) |
 
 ## ☎️ מערכות טלפוניות
 
