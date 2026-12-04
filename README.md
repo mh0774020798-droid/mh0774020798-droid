@@ -6,6 +6,10 @@
 
 כאן מרוכזים הפרויקטים של **מוקד המערכות**: מערכות טלפוניות, אפליקציות אנדרואיד, אתרים בעברית ותוספים לפורומים.
 
+### 🌐 [לאתר שלי: moked.duckdns.org](https://moked.duckdns.org/)
+
+שירותים, עבודות, מחשבון הצעת מחיר ויצירת קשר.
+
 ## 📱 אפליקציות אנדרואיד
 
 | פרויקט | מה הוא עושה | קישור |
@@ -26,7 +30,8 @@
 
 | פרויקט | מה הוא עושה | קישור |
 |:--|:--|:--|
-| **[אתר התדמית](https://github.com/mh0774020798-droid/tadmit)** | אפליקציות, מערכות IVR וקווי ימות המשיח | [🌐 כניסה](https://moked-six.vercel.app) |
+| **[האתר של יונתן](https://github.com/mh0774020798-droid/yonatan)** | אתר התדמית: שירותים, עבודות והצעות מחיר | [🌐 כניסה](https://moked.duckdns.org/) |
+| **[אתר התדמית הקודם](https://github.com/mh0774020798-droid/tadmit)** | אפליקציות, מערכות IVR וקווי ימות המשיח | [🌐 כניסה](https://moked-six.vercel.app) |
 | **[Maestro](https://github.com/mh0774020798-droid/miktzav)** | מעבדת מקצבים עם ייצוא MIDI | [🌐 כניסה](https://mh0774020798-droid.github.io/miktzav/) |
 | **[Music Muse](https://github.com/mh0774020798-droid/MusicMuse)** | ספרייה אישית וגילוי מוזיקה | [🌐 כניסה](https://musicmuse-five.vercel.app) |
 | **[Gemini Live](https://github.com/mh0774020798-droid/gemini.live)** | שיחה קולית מהדפדפן | [🌐 כניסה](https://mh0774020798-droid.github.io/gemini.live/) |
