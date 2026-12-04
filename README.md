@@ -12,7 +12,7 @@
 |:--|:--|:--|
 | **[צ׳אט כשר](https://github.com/mh0774020798-droid/kosher-chat)** | עוזר AI מקומי שפועל ללא אינטרנט | [⬇️ הורדה](https://github.com/mh0774020798-droid/kosher-chat/releases) |
 | **[ספוט-דוס 3.9.0](https://github.com/mh0774020798-droid/apps)** | נגן אופליין לאנדרואיד, לווינדוס ולמק | [⬇️ הורדה](https://github.com/mh0774020798-droid/apps/releases) |
-| **[כל האפליקציות](https://github.com/mh0774020798-droid/apps)** | עוזר אופליין, מסך מפוצל ובמקומן | [⬇️ הורדה](https://github.com/mh0774020798-droid/apps/releases) |
+| **[כל האפליקציות](https://github.com/mh0774020798-droid/apps)** | עוזר אופליין ומסך מפוצל | [⬇️ הורדה](https://github.com/mh0774020798-droid/apps/releases) |
 
 ## ☎️ מערכות טלפוניות
 
